@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --color-lavender: #E6E6FA;
+  --color-mint: #F5FFFA;
+  --color-lavender-dark: #D8BFD8;
+  --color-mint-dark: #98FB98;
+}
+
+body {
+  @apply bg-mint font-sans text-gray-800;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: white !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  @page {
+    margin: 2cm;
+  }
+}
+
+.print-only {
+  display: none;
+}
